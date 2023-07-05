@@ -1,5 +1,5 @@
-# 1. Main Page
+# Main Page
 
-# 2. Analysis Page
+# Analysis Page
 
-# 3. Settings Page
+# Settings Page
